@@ -1,0 +1,109 @@
+{
+  "project": "网络系统安全离线教材（多仓库分发）",
+  "owner": "chy6777",
+  "branch": "main",
+  "main_repo": "network-system-security-book",
+  "part_size_bytes": 47185920,
+  "total_source_files": 513,
+  "total_source_bytes": 1579289514,
+  "repositories": {
+    "network-system-security-book": {
+      "url": "https://github.com/chy6777/network-system-security-book",
+      "description": "《网络系统安全》离线图文教材主项目：全文/章节/习题/插图，附多仓库下载、单文件下载与大文件分片合并脚本（仅供个人学习，版权归原作者与出版社所有）",
+      "payload_files": 488,
+      "source_bytes": 90645674
+    },
+    "network-system-security-book-videos-01": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-01",
+      "description": "《网络系统安全》配套视频离线备份（第 1/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 371096763
+    },
+    "network-system-security-book-videos-02": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-02",
+      "description": "《网络系统安全》配套视频离线备份（第 2/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 8,
+      "source_bytes": 373376436
+    },
+    "network-system-security-book-videos-03": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-03",
+      "description": "《网络系统安全》配套视频离线备份（第 3/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 5,
+      "source_bytes": 370921363
+    },
+    "network-system-security-book-videos-04": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-04",
+      "description": "《网络系统安全》配套视频离线备份（第 4/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 373249278
+    }
+  },
+  "files": [
+    {
+      "path": "assets/videos/02-视频2-线上实验教学平台访问方法介绍.mp4",
+      "size": 10512609,
+      "sha256": "27f41862a95781ab9166d4efc0c1235df3d8fe4b5f5b38501e5945af9102d497",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/02-视频2-线上实验教学平台访问方法介绍.mp4"
+    },
+    {
+      "path": "assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4",
+      "size": 320966966,
+      "sha256": "5b9baee725cf303f3d737bc27fe1349f023474e4efb4f8a2dc2d8f69a217e42a",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part001",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part002",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part003",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part004",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part005",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part006",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part007"
+      ],
+      "part_sha256": [
+        "bf9589c37d544c92505d714436965e5df2b06925118e18a7242b6a7aed1ef6d0",
+        "6036f12df251c1aeb3b5d0f3b4a7d6be4d59101b0809345316e01adafd3353d6",
+        "33adda688a1889693ac2232aa0033e0d0b7abdf9519c3e6a04a529a426b242df",
+        "ac1a530407c709e6b051de2c76f5f864fe47bbafd8f6361c4c32943a99f15ab3",
+        "b0a1e4ae6455961ae6362240714572fb60e50f45b6fa19f77ef4036826988466",
+        "7eda0d314883a7aceea05893695fcdb0389006334461a64427d866c219640326",
+        "3406f507c821eaf093f78ae92418bffca8aee3f2ba01a40868a450e5e75f0a21"
+      ]
+    },
+    {
+      "path": "assets/videos/21-视频8-1-基于IAM的云服务访问示例-视频8-1-基于IAM的云服务访问示例.mp4",
+      "size": 9883582,
+      "sha256": "5af470607f03f7f96bb9609af3f877083b647ed5886a125d52bd31edf5fe33cf",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/21-视频8-1-基于IAM的云服务访问示例-视频8-1-基于IAM的云服务访问示例.mp4"
+    },
+    {
+      "path": "assets/videos/22-视频8-2-SASE访问实现过程动画-视频8-2-SASE访问实现过程动画.mp4",
+      "size": 20271092,
+      "sha256": "6b7cd55760d5c8a9415b10dea8f8d66457513bd5709beaa5da8077ee5ed4cd52",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/22-视频8-2-SASE访问实现过程动画-视频8-2-SASE访问实现过程动画.mp4"
+    },
+    {
+      "path": "assets/videos/23-视频9-1-安全管理流程的动态性与闭环性动画-视频9-1-安全管理流程的动态性与.mp4",
+      "size": 5412815,
+      "sha256": "aa057a792913803b32c8f5a5f3bec4ed3124ab87335bbb530e309182e6be1af8",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/23-视频9-1-安全管理流程的动态性与闭环性动画-视频9-1-安全管理流程的动态性与.mp4"
+    },
+    {
+      "path": "assets/videos/25-视频10-1-自动化运维流程示例动画-视频10-1-自动化运维流程示例动画.mp4",
+      "size": 4049699,
+      "sha256": "aed5b45e0cbde83290edb6ad63b2b3378096791a8bf0a261496a58a3505b84ae",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/25-视频10-1-自动化运维流程示例动画-视频10-1-自动化运维流程示例动画.mp4"
+    }
+  ]
+}
